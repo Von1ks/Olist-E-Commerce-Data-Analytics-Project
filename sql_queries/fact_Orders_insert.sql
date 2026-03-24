@@ -7,7 +7,8 @@ CAST(od.customer_id AS VARCHAR(50)),
 CAST(oi.order_item_id AS VARCHAR(50)),
 CAST(oi.price AS FLOAT),
 CAST(oi.freight_value AS FLOAT),
-CAST(od.order_status AS VARCHAR(50))
+CAST(od.order_status AS VARCHAR(50)),
+order_purchase_timestamp
 FROM [dbo].[t_olist_order_items_dataset] oi
 JOIN [dbo].[t_olist_orders_dataset] od
 ON oi.order_id = od.order_id

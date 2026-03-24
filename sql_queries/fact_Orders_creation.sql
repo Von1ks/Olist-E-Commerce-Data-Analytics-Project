@@ -6,5 +6,6 @@ customer_id VARCHAR(50) FOREIGN KEY REFERENCES dim_Customers(c_id),
 order_item_id VARCHAR(50), 
 price FLOAT,
 freight_value FLOAT,
-order_status VARCHAR(50)
+order_status VARCHAR(50),
+order_purchase_date DATETIME2
 )
